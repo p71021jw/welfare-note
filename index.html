@@ -6,214 +6,550 @@
   <title>생활·복지 정보 노트 — 정부 지원금·복지 제도·생활비 절약 정리</title>
   <meta name="description" content="정부 지원금, 복지 제도, 공과금 환급, 대출·주거 지원까지. 조건과 신청 기간, 준비 서류를 알기 쉽게 정리한 생활·복지 정보 블로그입니다." />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#FAF7F2" />
   <link rel="canonical" href="https://p71021jw.github.io/welfare-note/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="생활·복지 정보 노트" />
   <meta property="og:title" content="생활·복지 정보 노트 — 정부 지원금·복지 제도·생활비 절약 정리" />
   <meta property="og:description" content="정부 지원금, 복지 제도, 공과금 환급, 대출·주거 지원까지. 조건과 신청 기간, 준비 서류를 알기 쉽게 정리한 생활·복지 정보 블로그입니다." />
   <meta property="og:url" content="https://p71021jw.github.io/welfare-note/" />
+  <meta property="og:image" content="https://p71021jw.github.io/welfare-note/assets/hero-note.jpg" />
   <meta property="og:locale" content="ko_KR" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="생활·복지 정보 노트" />
   <meta name="twitter:description" content="정부 지원금, 복지 제도, 공과금 환급, 대출·주거 지원 정보를 알기 쉽게 정리합니다." />
+  <meta name="twitter:image" content="https://p71021jw.github.io/welfare-note/assets/hero-note.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" />
 
   <style>
     :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --accent: #0f766e;
-      --accent-soft: #f0fdfa;
-      --border: #e2e8f0;
+      --bg: #FAF7F2;
+      --bg-2: #F4EEE2;
+      --card: #FFFDF9;
+      --border: #EAE3D5;
+      --text: #3B372F;
+      --soft: #5F594D;
+      --muted: #8E877A;
+      --green: #2D6A4F;
+      --green-soft: #EAF4EE;
+      --green-line: #CFE3D6;
+      --amber: #D97706;
+      --amber-soft: #FDF1DE;
+      --terra: #E07A5F;
+      --sans: "Gowun Dodum", "Apple SD Gothic Neo", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+      --serif: "Gowun Batang", "Gowun Dodum", "Apple SD Gothic Neo", serif;
+      --radius: 22px;
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
-      background: var(--bg);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(900px 480px at 8% -10%, #FFF6E7 0%, rgba(255, 246, 231, 0) 62%),
+        radial-gradient(720px 440px at 98% 2%, #EFF6EF 0%, rgba(239, 246, 239, 0) 58%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
       color: var(--text);
-      line-height: 1.75;
-      -webkit-text-size-adjust: 100%;
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.85;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; }
-    .wrap {
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 28px 18px 64px;
-    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 26px 20px 72px; }
 
-    /* header */
+    /* ── header ───────────────────────────── */
     .site-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 16px;
-      margin-bottom: 22px;
-      border-bottom: 1px solid var(--border);
+      gap: 14px;
+      padding: 4px 4px 20px;
     }
     .brand {
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
       text-decoration: none;
+      color: var(--text);
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+      line-height: normal;
     }
-    .brand span { color: var(--accent); }
+    .brand .leaf {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 31px;
+      height: 31px;
+      border-radius: 50%;
+      background: var(--green-soft);
+      border: 1px solid var(--green-line);
+      font-size: 15px;
+      line-height: normal;
+    }
     .head-note {
-      font-size: 12.5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: normal;
+      font-size: 12.4px;
       color: var(--muted);
+      letter-spacing: 0.02em;
       white-space: nowrap;
     }
 
-    /* hero */
+    /* ── hero ─────────────────────────────── */
     .hero {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 30px 24px 26px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.9) inset,
+        0 16px 36px -22px rgba(92, 76, 48, 0.32),
+        0 3px 10px -7px rgba(92, 76, 48, 0.18);
+    }
+    .hero-media { background: var(--bg-2); }
+    .hero-media img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 7.2;
+      object-fit: cover;
+      object-position: center 46%;
+    }
+    .hero-body { padding: 26px 30px 30px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      line-height: normal;
+      font-size: 12.8px;
+      color: var(--green);
+      background: var(--green-soft);
+      border: 1px solid var(--green-line);
+      border-radius: 999px;
+      padding: 6px 13px;
+      margin: 0 0 15px;
     }
     .hero h1 {
-      font-size: 27px;
-      line-height: 1.35;
-      margin: 0 0 12px;
-      letter-spacing: -0.02em;
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: -0.025em;
+      margin: 0 0 14px;
     }
     .hero h1 em {
       font-style: normal;
-      color: var(--accent);
+      color: var(--green);
+      background: linear-gradient(transparent 68%, #DCEBE0 68%);
+      padding: 0 2px 1px;
     }
-    .hero p {
+    .hero-desc {
       margin: 0;
-      font-size: 15px;
-      color: #334155;
+      font-size: 15.2px;
+      line-height: 1.85;
+      color: var(--soft);
     }
-    .tags {
+    .hero-desc b { color: var(--text); }
+
+    /* ── chips ────────────────────────────── */
+    .chips {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 16px;
+      gap: 8px;
+      margin: 20px 0 0;
+      padding: 0;
+      list-style: none;
     }
-    .tags span {
-      display: inline-block;
-      font-size: 12.5px;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid #99f6e4;
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: normal;
+      gap: 5px;
+      padding: 8px 14px;
       border-radius: 999px;
-      padding: 3px 10px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--soft);
+      font-family: inherit;
+      font-size: 13.2px;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
-
-    /* post list */
-    h2.section {
-      font-size: 15px;
-      letter-spacing: 0.02em;
-      color: var(--muted);
-      margin: 34px 0 12px;
+    .chip:hover { border-color: #DCD2BE; color: var(--text); }
+    .chip[aria-pressed="true"] {
+      background: var(--green-soft);
+      border-color: var(--green-line);
+      color: var(--green);
       font-weight: 700;
     }
+
+    /* ── section head ─────────────────────── */
+    .block { margin-top: 44px; }
+    .block-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 2px 15px;
+    }
+    .section-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+      line-height: normal;
+    }
+    .section-title::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--terra);
+      box-shadow: 0 0 0 4px rgba(224, 122, 95, 0.13);
+      flex: 0 0 auto;
+    }
+    .section-sub {
+      margin-left: auto;
+      font-size: 12.7px;
+      color: var(--muted);
+      line-height: normal;
+    }
+
+    /* ── post card ────────────────────────── */
     .post-list {
       display: grid;
-      gap: 12px;
+      gap: 14px;
       margin: 0;
       padding: 0;
       list-style: none;
     }
+    .post-list [hidden] { display: none !important; }
     .post-card {
-      display: block;
+      display: grid;
+      grid-template-columns: 196px 1fr;
+      gap: 18px;
+      align-items: center;
+      padding: 14px;
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px 22px;
+      border-radius: 20px;
       text-decoration: none;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
-      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+      color: inherit;
+      box-shadow: 0 12px 26px -22px rgba(92, 76, 48, 0.55);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
     .post-card:hover {
-      border-color: #99f6e4;
-      transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+      transform: translateY(-2px);
+      border-color: #DDD3BF;
+      box-shadow: 0 20px 34px -24px rgba(92, 76, 48, 0.55);
+    }
+    .thumb {
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg-2);
+      align-self: stretch;
+    }
+    .thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .post-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: normal;
+      font-size: 11.7px;
+      color: var(--green);
+      background: var(--green-soft);
+      border: 1px solid var(--green-line);
+      border-radius: 999px;
+      padding: 4px 9px;
     }
     .post-date {
-      font-size: 12.5px;
+      font-size: 12.2px;
       color: var(--muted);
-      letter-spacing: 0.01em;
+      line-height: normal;
     }
     .post-card h3 {
-      font-size: 18px;
-      line-height: 1.45;
-      margin: 6px 0 8px;
-      letter-spacing: -0.01em;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 18.5px;
+      line-height: 1.5;
+      letter-spacing: -0.02em;
+      margin: 0 0 7px;
     }
     .post-card p {
       margin: 0;
-      font-size: 14px;
-      color: #475569;
+      font-size: 14.2px;
+      line-height: 1.8;
+      color: var(--soft);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
-    .more {
-      display: inline-block;
-      margin-top: 10px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--accent);
+    .read-more {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      line-height: normal;
+      margin-top: 11px;
+      font-size: 13.2px;
+      font-weight: 700;
+      color: var(--green);
+    }
+    .empty-msg {
+      margin: 4px 0 0;
+      padding: 22px 20px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      background: var(--card);
+      border: 1px dashed var(--border);
+      border-radius: 18px;
     }
 
-    /* footer */
-    footer {
-      margin-top: 40px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
+    /* ── note cards ───────────────────────── */
+    .notes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .note-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 16px 17px;
+      box-shadow: 0 10px 22px -20px rgba(92, 76, 48, 0.5);
+    }
+    .note-card .emoji {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 37px;
+      height: 37px;
+      margin-bottom: 10px;
+      border-radius: 12px;
+      background: var(--amber-soft);
+      border: 1px solid #F6E3C6;
+      font-size: 17px;
+      line-height: normal;
+    }
+    .note-card h3 {
+      margin: 0 0 4px;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 14.8px;
+      letter-spacing: -0.01em;
+      line-height: 1.5;
+    }
+    .note-card p {
+      margin: 0;
+      font-size: 12.9px;
+      line-height: 1.7;
       color: var(--muted);
     }
-    footer p { margin: 0 0 4px; }
 
-    @media (max-width: 600px) {
-      .wrap { padding: 20px 14px 48px; }
-      .hero { padding: 24px 18px; }
-      .hero h1 { font-size: 22px; }
-      .post-card { padding: 18px 16px; }
-      .post-card h3 { font-size: 17px; }
+    /* ── footer ───────────────────────────── */
+    .dashed {
+      height: 1px;
+      margin: 40px 0 0;
+      background: repeating-linear-gradient(90deg, #DFD6C3 0 6px, transparent 6px 12px);
+    }
+    .foot-card {
+      margin-top: 24px;
+      padding: 20px 22px;
+      background: linear-gradient(180deg, #F1F7F0 0%, #FBF8F0 100%);
+      border: 1px solid var(--green-line);
+      border-radius: 20px;
+      font-size: 13.4px;
+      line-height: 1.8;
+      color: var(--soft);
+    }
+    .foot-card p { margin: 0; }
+    .foot-card p + p { margin-top: 6px; }
+    .foot-card b { color: var(--green); }
+    .copy {
+      margin: 18px 0 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: normal;
+    }
+
+    /* ── responsive ───────────────────────── */
+    @media (max-width: 640px) {
+      .wrap { padding: 18px 15px 56px; }
+      .hero-media img { aspect-ratio: 16 / 9; }
+      .hero-body { padding: 22px 20px 24px; }
+      .hero h1 { font-size: 24px; line-height: 1.45; }
+      .hero-desc { font-size: 14.4px; }
+      .post-card { grid-template-columns: 1fr; gap: 13px; padding: 13px; }
+      .thumb img { aspect-ratio: 16 / 9; }
+      .thumb { justify-self: stretch; }
+      .post-card h3 { font-size: 17.5px; }
+      .post-card p { -webkit-line-clamp: 4; font-size: 14px; }
+      .notes { grid-template-columns: 1fr; }
+      .note-card { display: grid; grid-template-columns: 37px 1fr; column-gap: 12px; align-items: start; }
+      .note-card .emoji { margin-bottom: 0; grid-row: span 2; }
+      .section-sub { display: none; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
     <header class="site-head">
-      <a class="brand" href="./index.html">생활·복지 정보 <span>노트</span></a>
-      <span class="head-note">2026</span>
+      <a class="brand" href="./index.html">
+        <span class="leaf" aria-hidden="true">🌿</span>
+        <span>생활·복지 정보 노트</span>
+      </a>
+      <span class="head-note">정부 지원금 · 생활비</span>
     </header>
 
     <section class="hero">
-      <h1>받을 수 있는 돈, <em>놓치지 않게</em> 정리합니다</h1>
-      <p>정부 지원금과 복지 제도는 조건과 신청 기간이 조금씩 다릅니다. 복잡한 공고문 대신 <strong>누가 받을 수 있는지</strong>, <strong>얼마를 받는지</strong>, <strong>무엇을 준비해야 하는지</strong>만 골라 알기 쉽게 정리해 둡니다.</p>
-      <div class="tags">
-        <span>정부 지원금</span>
-        <span>복지 제도</span>
-        <span>공과금·환급</span>
-        <span>주거·대출 지원</span>
+      <div class="hero-media">
+        <picture>
+          <source srcset="./assets/hero-note.webp" type="image/webp" />
+          <img src="./assets/hero-note.jpg" width="1480" height="833" alt="따뜻한 크림색 책상 위에 펼쳐진 노트와 작은 화분, 김이 오르는 차 한 잔이 놓인 수채화 일러스트" />
+        </picture>
+      </div>
+      <div class="hero-body">
+        <p class="eyebrow">🌱 매일 조금씩, 생활을 정리하는 노트</p>
+        <h1>받을 수 있는 돈,<br /><em>놓치지 않게</em> 정리해 드려요</h1>
+        <p class="hero-desc">
+          정부 지원금과 복지 제도는 조건도, 신청 기간도 조금씩 다릅니다. 복잡한 공고문 대신
+          <b>누가 받을 수 있는지</b>, <b>얼마를 받는지</b>, <b>무엇을 준비해야 하는지</b>만 골라서
+          제가 읽고 정리하듯 편하게 적어 둡니다.
+        </p>
+        <ul class="chips" role="group" aria-label="글 주제로 골라보기">
+          <li><button type="button" class="chip" data-filter="전체" aria-pressed="true">전체</button></li>
+          <li><button type="button" class="chip" data-filter="정부 지원금" aria-pressed="false">정부 지원금</button></li>
+          <li><button type="button" class="chip" data-filter="공과금·환급" aria-pressed="false">공과금·환급</button></li>
+          <li><button type="button" class="chip" data-filter="복지 제도" aria-pressed="false">복지 제도</button></li>
+          <li><button type="button" class="chip" data-filter="주거·대출" aria-pressed="false">주거·대출</button></li>
+        </ul>
       </div>
     </section>
 
-    <h2 class="section">최근 글</h2>
-    <ul class="post-list">
-      <li>
-        <a class="post-card" href="./posts/2026-hanjeon-appliance-refund.html">
-          <span class="post-date">2026-12-08</span>
-          <h3>2026 한전 고효율가전 환급 최대 30만 원, 어떻게 받을까요?</h3>
-          <p>기초생활수급자·차상위·다자녀 가구가 1등급 가전을 사면 구매가의 30% 또는 15%를 현금으로 돌려받는 한전 고효율가전 지원사업. 대상 가구, 지원 품목 11종, 미리 찍어둘 서류 4가지까지 한 번에 정리했어요.</p>
-          <span class="more">글 읽기 →</span>
-        </a>
-      </li>
-    </ul>
+    <section class="block" aria-labelledby="latest-title">
+      <div class="block-head">
+        <h2 class="section-title" id="latest-title">최근 글</h2>
+        <span class="section-sub">한 편씩 천천히 쌓아 갑니다</span>
+      </div>
+      <ul class="post-list" id="post-list">
+        <li class="post-item" data-tags="정부 지원금,공과금·환급">
+          <a class="post-card" href="./posts/2026-hanjeon-appliance-refund.html">
+            <div class="thumb">
+              <picture>
+                <source srcset="./assets/post-appliance.webp" type="image/webp" />
+                <img src="./assets/post-appliance.jpg" width="1400" height="933" alt="따뜻한 거실에 나란히 선 냉장고·세탁기·에어컨·TV 일러스트" />
+              </picture>
+            </div>
+            <div class="post-text">
+              <div class="post-top">
+                <span class="tag-pill">공과금·환급</span>
+                <span class="post-date">2026.12.08</span>
+              </div>
+              <h3>2026 한전 고효율가전 환급, 최대 30만 원 받는 방법</h3>
+              <p>
+                기초생활수급자·차상위·다자녀 가구가 1등급 가전을 사면 구매가의 30% 또는 15%를
+                현금으로 돌려받는 한전 고효율가전 지원사업. 대상 가구, 지원 품목 11종,
+                미리 찍어둘 사진 4가지까지 한 번에 정리했어요.
+              </p>
+              <span class="read-more">읽어보기 <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <p class="empty-msg" id="empty-msg" hidden>이 주제의 글은 아직 준비 중이에요 🌱 곧 따뜻한 이야기로 채워 둘게요.</p>
+    </section>
+
+    <section class="block" aria-labelledby="about-title">
+      <div class="block-head">
+        <h2 class="section-title" id="about-title">이 노트에 담는 것</h2>
+        <span class="section-sub">읽고 나면 바로 쓸 수 있게</span>
+      </div>
+      <div class="notes">
+        <div class="note-card">
+          <span class="emoji" aria-hidden="true">💰</span>
+          <h3>정부 지원금</h3>
+          <p>내가 받을 수 있는지, 얼마인지부터 확인해요.</p>
+        </div>
+        <div class="note-card">
+          <span class="emoji" aria-hidden="true">💡</span>
+          <h3>공과금·환급</h3>
+          <p>전기·가스요금 감면과 환급 신청 방법을 정리해요.</p>
+        </div>
+        <div class="note-card">
+          <span class="emoji" aria-hidden="true">🏡</span>
+          <h3>주거·대출 지원</h3>
+          <p>전세·구입 자금과 보증 조건을 쉽게 풀어 드려요.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="dashed" role="presentation"></div>
 
     <footer>
-      <p><strong>생활·복지 정보 노트</strong></p>
-      <p>공고문과 기관 안내를 바탕으로 정리하며, 제도는 바뀔 수 있으니 신청 전에 해당 기관에 한 번 더 확인하시길 권합니다.</p>
-      <p>© 2026 생활·복지 정보 노트</p>
+      <div class="foot-card">
+        <p><b>생활·복지 정보 노트</b>는 공고문과 기관 안내를 직접 읽고 정리하는 블로그입니다.</p>
+        <p>제도는 조건과 기간이 바뀔 수 있으니, 신청 전에 해당 기관에 한 번 더 확인하시길 권합니다.</p>
+      </div>
+      <p class="copy">© 2026 생활·복지 정보 노트</p>
     </footer>
   </div>
+
+  <script>
+    (function () {
+      var chips = [].slice.call(document.querySelectorAll('.chip'));
+      var items = [].slice.call(document.querySelectorAll('.post-item'));
+      var empty = document.getElementById('empty-msg');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (other) {
+            other.setAttribute('aria-pressed', other === chip ? 'true' : 'false');
+          });
+          var shown = 0;
+          items.forEach(function (item) {
+            var tags = (item.getAttribute('data-tags') || '').split(',');
+            var show = filter === '전체' || tags.indexOf(filter) !== -1;
+            item.hidden = !show;
+            if (show) { shown++; }
+          });
+          if (empty) { empty.hidden = shown > 0; }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

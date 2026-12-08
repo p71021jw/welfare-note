@@ -11,3 +11,5 @@
 1. `posts/` 아래에 새 HTML 파일을 만든다 (기존 글 상단 헤더·스타일 재사용).
 2. `index.html`의 `최근 글` 목록 맨 위에 카드(날짜·제목·요약)를 추가한다.
 3. `sitemap.xml`에 새 글 URL을 추가한다.
+4. 이미지: `assets/`에 webp + jpg로 둔다(원본 PNG는 저장소 밖 `work/blog-assets-source/`).
+5. 폰트: Google Fonts `Gowun Batang`(제목) · `Gowun Dodum`(본문) · `Gaegu`(손글씨 포인트).
