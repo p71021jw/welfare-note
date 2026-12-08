@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>생활·복지 정보 노트 — 정부 지원금·복지 제도·생활비 절약 정리</title>
+  <meta name="description" content="정부 지원금, 복지 제도, 공과금 환급, 대출·주거 지원까지. 조건과 신청 기간, 준비 서류를 알기 쉽게 정리한 생활·복지 정보 블로그입니다." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://p71021jw.github.io/welfare-note/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="생활·복지 정보 노트" />
+  <meta property="og:title" content="생활·복지 정보 노트 — 정부 지원금·복지 제도·생활비 절약 정리" />
+  <meta property="og:description" content="정부 지원금, 복지 제도, 공과금 환급, 대출·주거 지원까지. 조건과 신청 기간, 준비 서류를 알기 쉽게 정리한 생활·복지 정보 블로그입니다." />
+  <meta property="og:url" content="https://p71021jw.github.io/welfare-note/" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="생활·복지 정보 노트" />
+  <meta name="twitter:description" content="정부 지원금, 복지 제도, 공과금 환급, 대출·주거 지원 정보를 알기 쉽게 정리합니다." />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      -webkit-text-size-adjust: 100%;
+    }
+    a { color: inherit; }
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    /* header */
+    .site-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    .head-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* hero */
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px 24px 26px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .hero h1 {
+      font-size: 27px;
+      line-height: 1.35;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .hero p {
+      margin: 0;
+      font-size: 15px;
+      color: #334155;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .tags span {
+      display: inline-block;
+      font-size: 12.5px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #99f6e4;
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+
+    /* post list */
+    h2.section {
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+      margin: 34px 0 12px;
+      font-weight: 700;
+    }
+    .post-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .post-card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      text-decoration: none;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .post-card:hover {
+      border-color: #99f6e4;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.07);
+    }
+    .post-date {
+      font-size: 12.5px;
+      color: var(--muted);
+      letter-spacing: 0.01em;
+    }
+    .post-card h3 {
+      font-size: 18px;
+      line-height: 1.45;
+      margin: 6px 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .post-card p {
+      margin: 0;
+      font-size: 14px;
+      color: #475569;
+    }
+    .more {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* footer */
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    footer p { margin: 0 0 4px; }
+
+    @media (max-width: 600px) {
+      .wrap { padding: 20px 14px 48px; }
+      .hero { padding: 24px 18px; }
+      .hero h1 { font-size: 22px; }
+      .post-card { padding: 18px 16px; }
+      .post-card h3 { font-size: 17px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-head">
+      <a class="brand" href="./index.html">생활·복지 정보 <span>노트</span></a>
+      <span class="head-note">2026</span>
+    </header>
+
+    <section class="hero">
+      <h1>받을 수 있는 돈, <em>놓치지 않게</em> 정리합니다</h1>
+      <p>정부 지원금과 복지 제도는 조건과 신청 기간이 조금씩 다릅니다. 복잡한 공고문 대신 <strong>누가 받을 수 있는지</strong>, <strong>얼마를 받는지</strong>, <strong>무엇을 준비해야 하는지</strong>만 골라 알기 쉽게 정리해 둡니다.</p>
+      <div class="tags">
+        <span>정부 지원금</span>
+        <span>복지 제도</span>
+        <span>공과금·환급</span>
+        <span>주거·대출 지원</span>
+      </div>
+    </section>
+
+    <h2 class="section">최근 글</h2>
+    <ul class="post-list">
+      <li>
+        <a class="post-card" href="./posts/2026-hanjeon-appliance-refund.html">
+          <span class="post-date">2026-12-08</span>
+          <h3>2026 한전 고효율가전 환급 최대 30만 원, 어떻게 받을까요?</h3>
+          <p>기초생활수급자·차상위·다자녀 가구가 1등급 가전을 사면 구매가의 30% 또는 15%를 현금으로 돌려받는 한전 고효율가전 지원사업. 대상 가구, 지원 품목 11종, 미리 찍어둘 서류 4가지까지 한 번에 정리했어요.</p>
+          <span class="more">글 읽기 →</span>
+        </a>
+      </li>
+    </ul>
+
+    <footer>
+      <p><strong>생활·복지 정보 노트</strong></p>
+      <p>공고문과 기관 안내를 바탕으로 정리하며, 제도는 바뀔 수 있으니 신청 전에 해당 기관에 한 번 더 확인하시길 권합니다.</p>
+      <p>© 2026 생활·복지 정보 노트</p>
+    </footer>
+  </div>
+</body>
+</html>

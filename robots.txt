@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://p71021jw.github.io/welfare-note/sitemap.xml
