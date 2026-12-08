@@ -454,6 +454,7 @@
       transition: filter 0.15s ease, transform 0.15s ease;
     }
     .cta:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .cta .arrow { flex: 0 0 auto; }
     .cta-sub {
       margin: 11px 0 0;
       font-size: 13.2px;
@@ -481,13 +482,15 @@
     }
     .faq-q .mark { color: var(--terra); flex: 0 0 auto; }
     .faq-a {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
       margin: 0;
-      padding-left: 21px;
       font-size: 14.2px;
       line-height: 1.85;
       color: var(--soft);
     }
-    .faq-a .mark { color: var(--green); font-weight: 700; }
+    .faq-a .mark { color: var(--green); font-weight: 700; flex: 0 0 auto; }
 
     /* ── article foot ─────────────────────── */
     .article-foot {
@@ -532,7 +535,7 @@
       .summary-note li { font-size: 14.3px; }
       .photo-grid { grid-template-columns: 1fr; }
       .item-row { grid-template-columns: 1fr; gap: 8px; padding: 13px 14px; }
-      .cta { width: 100%; }
+      .cta { width: 100%; padding: 13px 16px; font-size: 13.6px; gap: 7px; }
       table.reg {
         display: block;
         margin: 12px 0 8px;
@@ -558,12 +561,18 @@
         border: 0;
         white-space: normal;
       }
+      table.reg td[data-label] {
+        display: flex;
+        align-items: baseline;
+        gap: 7px;
+      }
       table.reg td[data-label]::before {
         content: attr(data-label);
-        display: inline-block;
-        min-width: 62px;
+        flex: 0 0 auto;
+        width: 58px;
         color: var(--muted);
         font-size: 12.5px;
+        line-height: 1.7;
       }
       table.reg td.group {
         padding-bottom: 4px;
@@ -730,7 +739,7 @@
         </ol>
         <div class="cta-wrap">
           <a class="cta" href="https://en-ter.co.kr/support/main/main.do" target="_blank" rel="noopener">
-            한전 고효율가전 지원사업 누리집 바로가기 <span aria-hidden="true">↗</span>
+            한전 고효율가전 지원사업 누리집 바로가기 <span class="arrow" aria-hidden="true">↗</span>
           </a>
           <p class="cta-sub">궁금한 점은 한전 고효율가전 고객센터(☎ 1551-1212)로 물어보세요.</p>
         </div>
