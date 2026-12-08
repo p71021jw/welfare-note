@@ -285,8 +285,7 @@
       white-space: nowrap;
     }
     table.reg th:nth-child(3), table.reg td:nth-child(3),
-    table.reg th:nth-child(4), table.reg td[data-span] { white-space: nowrap; }
-    .limit-line { display: none; }
+    table.reg th:nth-child(4), table.reg td:nth-child(4) { white-space: nowrap; }
     .table-caption {
       margin: 0 0 18px;
       padding-left: 11px;
@@ -571,16 +570,7 @@
         font-size: 15px;
       }
       table.reg td.group::before { content: none; }
-      table.reg td[data-span] { display: none; }
-      .limit-line {
-        display: block;
-        margin: 0 0 18px;
-        padding-left: 11px;
-        border-left: 3px solid var(--green-line);
-        font-size: 13.2px;
-        line-height: 1.8;
-        color: var(--muted);
-      }
+      table.reg td:nth-child(4) { white-space: normal; }
     }
   </style>
 </head>
@@ -640,17 +630,17 @@
               <td class="group" data-label="구분">㉮군</td>
               <td data-label="해당 가구">기초생활수급자, 차상위계층, 장애인(1~3급), 국가·독립유공자 등</td>
               <td data-label="지원 비율">구매가의 30%</td>
-              <td data-span="1" data-label="한도" rowspan="2">가구당 누적 30만 원</td>
+              <td data-label="한도">가구당 누적 30만 원</td>
             </tr>
             <tr>
               <td class="group" data-label="구분">㉯군</td>
               <td data-label="해당 가구">3자녀 이상, 출산(3년 미만) 가구, 5인 이상 대가족</td>
               <td data-label="지원 비율">구매가의 15%</td>
+              <td data-label="한도">가구당 누적 30만 원</td>
             </tr>
           </tbody>
         </table>
-        <p class="limit-line">㉮군·㉯군 모두 가구당 누적 최대 30만 원까지 받을 수 있어요.</p>
-        <p class="table-caption">지원 비율은 결제 금액에서 부가가치세를 뺀 금액 기준으로 계산해요. 30만 원 한도는 매년 새로 채워지는 게 아니라 가구당 누적 한도라는 점도 기억해 두세요.</p>
+        <p class="table-caption">㉮군·㉯군 모두 가구당 누적 최대 30만 원까지예요. 지원 비율은 결제 금액에서 부가가치세를 뺀 금액 기준으로 계산하고, 한도는 매년 새로 채워지는 게 아니라 가구당 누적 한도라는 점도 기억해 두세요.</p>
 
         <h2>🔌 어떤 가전이 해당될까요?</h2>
         <p>
@@ -728,7 +718,7 @@
           </div>
         </div>
 
-        <h2>🖱️ 신청은 이렇게 하면 끝!</h2>
+        <h2>📝 신청은 이렇게 하면 끝!</h2>
         <p>
           위 4가지를 준비하셨다면 한전 고효율가전 구매지원 누리집에 들어가서 아래 순서로
           진행하시면 끝이에요.
