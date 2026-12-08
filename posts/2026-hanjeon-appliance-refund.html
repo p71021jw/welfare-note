@@ -112,11 +112,17 @@
       border: 1px solid var(--border);
       padding: 10px 12px;
       text-align: left;
+      word-break: keep-all;
     }
     th {
       background: #f1f5f9;
       font-weight: 700;
     }
+    .limit-line { display: none; }
+    /* 좁은 열은 한 줄로 두고 남는 폭을 해당 가구 설명에 준다 */
+    table.reg td.group,
+    table.reg th:nth-child(3), table.reg td:nth-child(3),
+    table.reg th:nth-child(4), table.reg td[data-span] { white-space: nowrap; }
     ul, ol {
       padding-left: 20px;
       margin: 10px 0 18px;
@@ -159,6 +165,47 @@
       .wrap { padding: 20px 14px 48px; }
       .article { padding: 22px 16px; }
       h1 { font-size: 22px; }
+
+      /* 표 → 카드형으로 바꿔 좁은 화면에서도 글자가 깨지지 않게 */
+      table.reg { display: block; font-size: 14px; margin: 12px 0 8px; }
+      table.reg thead { display: none; }
+      table.reg tbody { display: block; }
+      table.reg tr {
+        display: block;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 10px 14px 12px;
+        background: #fcfdfe;
+        margin-bottom: 8px;
+      }
+      table.reg td {
+        display: block;
+        border: 0;
+        padding: 2px 0;
+        white-space: normal;
+      }
+      table.reg td[data-label]::before {
+        content: attr(data-label);
+        display: inline-block;
+        min-width: 62px;
+        color: var(--muted);
+        font-size: 12.5px;
+      }
+      table.reg td.group {
+        font-weight: 700;
+        color: var(--accent);
+        padding-bottom: 4px;
+      }
+      table.reg td.group::before { content: none; }
+      table.reg td[data-span] { display: none; }
+      .limit-line {
+        display: block;
+        font-size: 13px;
+        color: var(--muted);
+        margin: 0 0 18px;
+        padding-left: 10px;
+        border-left: 3px solid #99f6e4;
+      }
     }
   </style>
 </head>
@@ -183,7 +230,7 @@
       <p>집에서 쓰던 오래된 냉장고나 세탁기, 에어컨을 1등급 가전으로 바꿀 계획이 있으시다면 한국전력공사의 <strong>고효율 가전제품 구매비용 지원사업</strong>을 꼭 챙겨보세요. 먼저 가전을 구매한 뒤에 영수증과 라벨 사진만 올리면 계좌로 현금을 돌려주는 제도예요.</p>
 
       <h2>1. 누가, 얼마나 돌려받을 수 있나요?</h2>
-      <table>
+      <table class="reg">
         <thead>
           <tr>
             <th>구분</th>
@@ -194,18 +241,19 @@
         </thead>
         <tbody>
           <tr>
-            <td>㉮군</td>
-            <td>기초생활수급자, 차상위계층, 장애인(1~3급), 국가·독립유공자 등</td>
-            <td>구매가의 30%</td>
-            <td rowspan="2">가구당 누적 30만 원</td>
+            <td class="group" data-label="구분">㉮군</td>
+            <td data-label="해당 가구">기초생활수급자, 차상위계층, 장애인(1~3급), 국가·독립유공자 등</td>
+            <td data-label="지원 비율">구매가의 30%</td>
+            <td data-span="1" data-label="한도" rowspan="2">가구당 누적 30만 원</td>
           </tr>
           <tr>
-            <td>㉯군</td>
-            <td>3자녀 이상, 출산(3년 미만) 가구, 5인 이상 대가족</td>
-            <td>구매가의 15%</td>
+            <td class="group" data-label="구분">㉯군</td>
+            <td data-label="해당 가구">3자녀 이상, 출산(3년 미만) 가구, 5인 이상 대가족</td>
+            <td data-label="지원 비율">구매가의 15%</td>
           </tr>
         </tbody>
       </table>
+      <p class="limit-line">㉮군·㉯군 모두 가구당 누적 최대 30만 원까지 받을 수 있어요.</p>
       <p>지원 비율은 결제 금액에서 부가가치세를 뺀 금액 기준으로 계산해요. 그리고 30만 원 한도는 매년 새로 채워지는 게 아니라 가구당 누적 한도라는 점도 기억해 두시면 좋아요.</p>
 
       <h2>2. 어떤 가전이 대상인가요? (11종)</h2>
