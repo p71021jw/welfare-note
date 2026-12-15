@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow" />
+<title>_check (임시 확인용)</title>
+<style>
+  body { margin: 0; font-family: sans-serif; background: #333; color: #fff; }
+  .row { display: flex; gap: 12px; padding: 12px; }
+  .col { background: #888; }
+  h2 { font-size: 13px; margin: 4px 0; }
+  iframe { display: block; border: 0; background: #fff; }
+  #out { white-space: pre; font: 12px monospace; padding: 10px; background: #000; }
+</style>
+</head>
+<body>
+<div id="out">measuring…</div>
+<div class="row">
+  <div class="col"><h2>index 360</h2><iframe id="i360" src="./index.html" width="360" height="1400"></iframe></div>
+  <div class="col"><h2>index 390</h2><iframe id="i390" src="./index.html" width="390" height="1400"></iframe></div>
+</div>
+<div class="row">
+  <div class="col"><h2>post 360</h2><iframe id="p360" src="./posts/2026-nhis-refund-limit.html" width="360" height="1400"></iframe></div>
+  <div class="col"><h2>post 390</h2><iframe id="p390" src="./posts/2026-nhis-refund-limit.html" width="390" height="1400"></iframe></div>
+</div>
+<script>
+  window.addEventListener('load', function () {
+    var lines = [];
+    ['i360','i390','p360','p390'].forEach(function (id) {
+      var f = document.getElementById(id);
+      var d = f.contentDocument;
+      var de = d.documentElement;
+      var wide = [];
+      d.querySelectorAll('body *').forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.right > de.clientWidth + 1) { wide.push(el.tagName + '.' + (el.className || '') + ' right=' + Math.round(r.right)); }
+      });
+      var imgs = [];
+      d.querySelectorAll('img').forEach(function (im) { imgs.push(im.currentSrc.split('/').pop() + ' ' + im.naturalWidth + 'x' + im.naturalHeight + ' shown=' + Math.round(im.getBoundingClientRect().width) + 'x' + Math.round(im.getBoundingClientRect().height)); });
+      lines.push(id + ' clientW=' + de.clientWidth + ' scrollW=' + de.scrollWidth + ' overflow=' + (de.scrollWidth > de.clientWidth) + ' imgs=[' + imgs.join(' | ') + '] wide=[' + wide.slice(0, 5).join(' ; ') + ']');
+    });
+    document.getElementById('out').textContent = lines.join('\n');
+    document.title = 'check-done';
+  });
+</script>
+</body>
+</html>
